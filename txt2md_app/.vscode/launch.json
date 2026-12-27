@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "txt2md: GUI",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_gui.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "txt2md: CLI (current file)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_cli.py",
+      "args": ["${file}", "--toc", "-f"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}

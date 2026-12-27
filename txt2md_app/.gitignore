@@ -1,0 +1,7 @@
+# build output and caches
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec.bak
+.venv/
